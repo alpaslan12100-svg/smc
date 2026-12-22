@@ -1,0 +1,19 @@
+{
+  "pairs": [
+    "GBPUSD",
+    "EURUSD",
+    "USDJPY",
+    "AUDUSD",
+    "USDCAD"
+  ],
+  "timeframe": "15m",
+  "baseline_utc": "2026-12-21 21:45:00+00:00",
+  "min_fvg_pips": 7,
+  "left_pivot": 3,
+  "right_pivot": 3,
+  "max_wait_candles": 200,
+  "equal_tolerance_pips": 1.5,
+  "risk_reward": 2,
+  "entry": "FVG midpoint",
+  "execution": false
+}
